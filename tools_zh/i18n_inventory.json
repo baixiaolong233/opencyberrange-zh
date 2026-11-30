@@ -1,0 +1,6246 @@
+{
+ "Passwords do not match": {
+  "count": 8,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\ChangePassword.vue",
+   "platform\\frontend\\src\\views\\Profile.vue",
+   "platform\\frontend\\src\\views\\Register.vue",
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Failed to download report": {
+  "count": 7,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\Course.vue",
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Password must be at least 8 characters": {
+  "count": 6,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\ChangePassword.vue",
+   "platform\\frontend\\src\\views\\Profile.vue",
+   "platform\\frontend\\src\\views\\Register.vue",
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Password must contain at least one lowercase letter": {
+  "count": 6,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\ChangePassword.vue",
+   "platform\\frontend\\src\\views\\Profile.vue",
+   "platform\\frontend\\src\\views\\Register.vue",
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Password must contain at least one number": {
+  "count": 6,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\ChangePassword.vue",
+   "platform\\frontend\\src\\views\\Profile.vue",
+   "platform\\frontend\\src\\views\\Register.vue",
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Password must contain at least one uppercase letter": {
+  "count": 6,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\ChangePassword.vue",
+   "platform\\frontend\\src\\views\\Profile.vue",
+   "platform\\frontend\\src\\views\\Register.vue",
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "America/Chicago": {
+  "count": 5,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\Course.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue",
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Pending Review": {
+  "count": 5,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Confirm New Password": {
+  "count": 4,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\ChangePassword.vue",
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Course Code": {
+  "count": 4,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Course Name": {
+  "count": 4,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "End Date": {
+  "count": 4,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to fetch courses": {
+  "count": 4,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\CourseList.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue",
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Last 24 hours": {
+  "count": 4,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "Start Date": {
+  "count": 4,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "\"Download VPN Config\"": {
+  "count": 3,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ ") ? dt : dt +": {
+  "count": 3,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\Course.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ ")) return resettingCourseLab.value =": {
+  "count": 3,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\Course.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Account Information": {
+  "count": 3,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "All Courses": {
+  "count": 3,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Change Password": {
+  "count": 3,
+  "files": [
+   "platform\\frontend\\src\\views\\ChangePassword.vue",
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Click the": {
+  "count": 3,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Confirm new password": {
+  "count": 3,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\ChangePassword.vue",
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Copied to clipboard": {
+  "count": 3,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\Dashboard.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Description (optional)": {
+  "count": 3,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Docker Compose YAML": {
+  "count": 3,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Exercise Tester": {
+  "count": 3,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to delete course": {
+  "count": 3,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\Course.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to load exercise details": {
+  "count": 3,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to remove exercise": {
+  "count": 3,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to remove student": {
+  "count": 3,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\Course.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to reset exercise": {
+  "count": 3,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to save settings": {
+  "count": 3,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\Course.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "My Courses": {
+  "count": 3,
+  "files": [
+   "platform\\frontend\\src\\components\\AppSidebar.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue",
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Not Registered": {
+  "count": 3,
+  "files": [
+   "platform\\frontend\\src\\composables\\useVpnStatus.js",
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Username must start with a letter and contain only letters, numbers, underscores, and hyphens": {
+  "count": 3,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "peer.health_detail || ''": {
+  "count": 3,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "\"Latest handshake\"": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "&rarr; Level": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "(prefers-color-scheme: dark)": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\composables\\useTheme.js"
+  ]
+ },
+ ") ? dateStr : dateStr +": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ ") showAlert(": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Account Status": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Activity Log": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "All Exercises": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "All difficulties": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Assign Instructor": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Assigned instructor": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Can't install software?": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Cancel request failed": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Changing Password": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\ChangePassword.vue",
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Chapter Directory": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Clean Sweep": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Concurrent Spawns": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Confirm Password": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue",
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Connect and Verify": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Could not load the flag for this exercise": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Course Assessments (no track)": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Course Management": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Course Only": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Course archived": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Course deleted": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Create Account": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Create Exercise": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Current Password": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\ChangePassword.vue",
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Date Created": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Delete failed": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Disk Management": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Docker Compose": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Download and Import Configuration": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Drag to reorder": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Curriculum.vue",
+   "platform\\frontend\\src\\views\\WorkbooksLanding.vue"
+  ]
+ },
+ "Duration (min)": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Duration (minutes)": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Edit Track": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Edit User": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Endpoint URL": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Ensure outbound HTTPS (port 443) is allowed on your network": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Enter current password": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\ChangePassword.vue",
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Enter invite code": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\CourseList.vue",
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Enter new password": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\ChangePassword.vue",
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Enter your password": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Login.vue",
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Enter your username": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Login.vue",
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Exercise Studio": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue",
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Exercise name": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Exercise removed from course": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Exercise reset successfully": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Exercises not yet built will show &ldquo;preparing&rdquo; for a few minutes": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\components\\PrebuildBanner.vue",
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Failed to archive": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Failed to assign exercises": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to change password. Please try again": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\ChangePassword.vue",
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Failed to enroll": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to extend session": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Failed to fetch assignments": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to fetch enrollable users": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to generate report PDF": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to join course": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\CourseList.vue",
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Failed to launch lab": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Failed to remove peer": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to rename exercise": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to save setting": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to start the lab environment": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Failed to toggle active": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Failed to unarchive": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "First Blood": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "From an existing lab": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Hide flag": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Icon (emoji or class)": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "In the tunnel details, look for": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Install WireGuard": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Invalid email format": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Invite Code": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Join a Course": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\CourseList.vue",
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Lab Exercise": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Lab environments are finishing setup": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\components\\PrebuildBanner.vue",
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Last 1 hour": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "Last 6 hours": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "Last 7 days": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "Launch / Test": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Launch RangeBox": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Loading courses": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\CourseList.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Loading settings": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Nav Section": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "New Password": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\ChangePassword.vue",
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "New Password (leave blank to keep current)": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "No active sessions": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "No courses match the current filter": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "No due date": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "No exercises match your filters": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "No handshake appearing": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "No level": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "On a Roll": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Opens tomorrow": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Ops Center": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\components\\AppSidebar.vue",
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "Optional description": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Password must be at least 8 characters and contain uppercase, lowercase, and a number": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\ChangePassword.vue",
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Peer removed": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Registered (tunnel down)": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\composables\\useVpnStatus.js",
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Require Approval": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Resume Training": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\StudentDashboard.vue"
+  ]
+ },
+ "Run exercise tester": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Save Changes": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Search exercises": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Select All": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Select a level": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Select the": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Setup failed. Please try again": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Show the flag students submit": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Speed Demon": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Stop RangeBox": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Stress Tester": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Student removed": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Test poll error": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "User updated successfully": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Username must be at least 3 characters": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Username must be between 3 and 50 characters": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Uses a shared Windows VM; this server has no KVM hardware virtualization": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "VPN Peers": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "VPN Registered": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "When you're done with labs, click": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "ZIP File": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "ZIP of .md files": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "button above; the file saves as": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "courseSortDir === 'asc' ? 'Ascending' : 'Descending'": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue",
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "from the card above instead. It runs entirely in the browser and already sits on the lab network, so no VPN is needed": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "from your Downloads folder": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "is_approved: false, role": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "llm.msg =": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "showing received bytes. If both appear, you're connected! Start a lab from the Exercises page and scan its network": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "tunnel and click": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "with a recent time and": {
+  "count": 2,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "\"Import Tunnel(s) from File...\"": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "\"Import tunnel(s) from file\"": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "\"latest handshake\"": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "% | RAM": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "'' document.cookie =": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\utils\\wikiAuth.js"
+  ]
+ },
+ "'Click user profile to view full email'": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "'Orientation tour'": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GuidedTour.vue"
+  ]
+ },
+ "'View report (' + testerResults[lab.slug].status + ')'": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "(also available from the menu bar icon)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "(h.ip || '": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "(prefers-reduced-motion: reduce)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GuidedTour.vue"
+  ]
+ },
+ "(search for \"WireGuard\"), or grab it from": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "(students can access exercises)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "(students cannot access exercises)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "(threshold: 5%)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ ") await fetchLabAssignments() showAlert(": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ ") if (obj.hint_number != null) parts.push(": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ ") if (obj.hints_used != null) parts.push(": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ ") impersonatingSessionId.value = sessionId showAlert(": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ ").localeCompare(b.name ||": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ ").localeCompare(b.track_name ||": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ ").toLowerCase().includes(q) && !(lab.description ||": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "+ Add Level": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "+ Add exercises": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "+ Create Course": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "+ Create Exercise": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "+ Create Track": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "+ Upload Exercise": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "1 - API Only": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "1. Connect over the VPN": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\App.vue"
+  ]
+ },
+ "2 - Auth + API": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "2. Or skip the VPN with RangeBox": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\App.vue"
+  ]
+ },
+ "22 open ssh": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Login.vue"
+  ]
+ },
+ "3 - Full Load (Docker)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "3+ exercises in a row with no hints & first attempt": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "3. Find your exercises": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\App.vue"
+  ]
+ },
+ "4 - RangeBox VNC Load": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "4. Start your first lab": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\App.vue"
+  ]
+ },
+ "443 open https": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Login.vue"
+  ]
+ },
+ "80 open http": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Login.vue"
+  ]
+ },
+ "A correct flag completes the exercise and automatically shuts down your lab environment a few seconds later. Save any notes or command output from the lab machines before you submit": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "A valid email address is required": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "API Documentation": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "API key": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "ATT&CK for ICS": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Account Active": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Account Created": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Account created successfully! Your account is pending administrator approval. You will be able to log in once approved": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Achievement Awarded": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Action Taken": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\TicketPanel.vue"
+  ]
+ },
+ "Active Exercises": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Active Now": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "Active Sessions": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Active Sessions (": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Active VPN Peers": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Active ↗": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Add 1 hour to your session": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Add All": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Add Exercises": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Add Level to": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Add Update": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\TicketPanel.vue"
+  ]
+ },
+ "Add exercises to": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Add level": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Add these lines to": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Admin (": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Admin Account": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Admin Email": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Admin Panel": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Admin Username": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "After scanning, add discovered IPs to": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "All Categories": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "All Events": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "All Instructors": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "All Results": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "All Roles": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "All Statuses": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "All Students": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "All Tracks": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "All Visibility": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "All checks passing: platform and database, disk space, active sessions, backups, and core secrets": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "All course exercises are already in this assignment. Use the Exercises tab to add more exercises to the course": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "All exercises have been assigned to this course": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "All good": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "All labs completed!": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\StudentDashboard.vue"
+  ]
+ },
+ "All labs in this track are tagged": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\IcsCoveragePanel.vue"
+  ]
+ },
+ "All users are already enrolled": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Already have an account?": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "An error occurred": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Approve & Activate": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Are you sure you want to clear all session history? This cannot be undone": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Are you sure you want to delete this user?": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Are you sure you want to remove this VPN peer?": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Are you sure you want to remove this unknown VPN peer?": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Are you sure you want to stop this exercise?": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Are you sure you want to terminate ALL active sessions?": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Assign Exercises": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Assign Selected (": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Assigned Exercises (": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Assigned To": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Assigned to": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\TicketPanel.vue"
+  ]
+ },
+ "Assignment Report (PDF)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Assignment created": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Assignment deleted": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Assignment name": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Assignment updated": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Assignments (": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Attack Timeline": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\TicketPanel.vue"
+  ]
+ },
+ "Attack classification supported by Zeek conn_state analysis": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GradingReport.vue"
+  ]
+ },
+ "Available now": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Avg Completion": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "Avg Time per Exercise": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Back to course": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Backed up": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Backup created, but changes occurred after": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Backup failed": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Base score for completing an exercise": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Brief description": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Brief exercise description": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Browse templates, generate with AI, and review staged exercises": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Browse vetted environments and reskin to this course": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Browser-based Linux desktop, no VPN or local tools required": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Build Cache": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "CH_COURSE.../": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "CPU Limit per Container": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Cancel stress test failed": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Cancelling stress test": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Categorize Exercise": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Change Your Password": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\ChangePassword.vue"
+  ]
+ },
+ "Change track / level": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Changes after backup": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Chapters (": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Check your connection status": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Checking platform health": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Checking status": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Cleanup complete": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Clear History": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Clear Output": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Clear and Relaunch stops any active session, then starts a fresh environment. If it fails again, contact your instructor": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Click to copy invite code": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Clipboard unavailable. Select the flag and copy it manually": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Clone a template and edit its structure (advanced)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Close exercise panel": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Compare your ticket updates against this checklist. Which steps did you complete thoroughly? Which ones could you improve?": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GradingReport.vue"
+  ]
+ },
+ "Complete IOC list with all attacker and target indicators": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GradingReport.vue"
+  ]
+ },
+ "Complete previous exercise": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Completed Exercises": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Completed all assigned exercises in the course": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Completed an exercise on the first flag attempt": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Completed an exercise without using any hints": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Completed in under half the estimated time": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Completed on first attempt": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Completed under 25% of estimated time": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Completed under 50% of estimated time": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Completed under 75% of estimated time": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Config downloaded but the peer is not registered yet": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Configure initial security preferences": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Configure options and click": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Configure your VPN connection to access lab environments": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Confirm your password": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Confirm your setup configuration": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Connect a model to generate exercises. Add more than one and pick a default; the one marked Default is used unless you choose another at generation time. Keys are stored encrypted and never shown again": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Connect your RangeBox to this student's lab network": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Connected but no lab traffic": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Connecting to RangeBox": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\RangeBox.vue"
+  ]
+ },
+ "Connection established": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Login.vue"
+  ]
+ },
+ "Connection lost": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\RangeBox.vue"
+  ]
+ },
+ "Connection saved": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Container Logs — Session #": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Copy to clipboard": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Could not load ICS coverage": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\IcsCoveragePanel.vue"
+  ]
+ },
+ "Could not load attempts for this exercise": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Could not reach the test endpoint": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Could not remove the connection": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Could not save the connection": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Could not set default": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Could not stop the active lab session. Try Stop on the running exercise first": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Course Details": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Course Enrolled": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Course Enrollment": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Course Weekly Challenges": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Course activated": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Course created successfully": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Course deactivated": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Course description (visible to students)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Course name": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Course settings saved": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Course unarchived (still inactive — activate manually)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Covered techniques": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\IcsCoveragePanel.vue"
+  ]
+ },
+ "Create New Course": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Create New User": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Create Track": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Create User": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Create the initial administrator account": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Creating Account": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Curriculum Management": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Database Snapshots": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Database restored successfully": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Default Exercise Duration": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Delete cached Docker images": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Delete exercise": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Delete level": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Delete track": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Describe the attack timeline: initial access, lateral movement, exfiltration, etc": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\TicketPanel.vue"
+  ]
+ },
+ "Describe, paste, or upload requirements; the agent drafts exercises": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Detection Rules": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\TicketPanel.vue"
+  ]
+ },
+ "Detection rule submission to prevent recurrence": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GradingReport.vue"
+  ]
+ },
+ "Diagnostic Log": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "Discovered 3 hosts on network": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Login.vue"
+  ]
+ },
+ "Display name (blank = default)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Do not close this page": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Docker CPU allocation per exercise container (e.g. 0.5 = half a core, 1 = one full core)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Docker images, build cache, and disk usage": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Docker memory limit per exercise container (e.g. 512M, 1G)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Document your investigation action. What did you do? What did you find? What is your next step?": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\TicketPanel.vue"
+  ]
+ },
+ "Documentation Quality": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GradingReport.vue"
+  ]
+ },
+ "Don't have an account?": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Login.vue"
+  ]
+ },
+ "Download PDF": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Download PDF report": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Download and Save Configuration": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Download the config below to get started": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Download the official installer from": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Download your WireGuard config to connect from your own machine": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Due today": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Due tomorrow": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Edit Exercise": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Edit Level": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Edit exercise": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Edit level": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Edit track": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Enable optional modules for your deployment. These can be changed later from Admin Settings": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Enables WireGuard VPN connectivity for students to access lab environments": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Enroll Students": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Enter the code you were given": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Enter the invite code provided by your instructor": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\CourseList.vue"
+  ]
+ },
+ "Enter your email": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Error rate": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Executive Summary": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\TicketPanel.vue"
+  ]
+ },
+ "Exercise Name": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Exercise Network": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Exercise Sessions": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "Exercise assigned to course": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Exercise created": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Exercise re-categorized": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Exercise removed from assignment": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Exercise scan failed": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Exercise updated successfully": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Exercises (": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Exercises Completed": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Exercises assigned": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Expected output": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Exposes the Swagger UI (/docs) and ReDoc (/redoc) endpoints for the backend API. Disable in production": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to add labs": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to approve user": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to archive course": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to assign exercise": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to assign labs": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Failed to clear history": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to create assignment": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to create course": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to create exercise": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to create level": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to create track": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to create user": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to delete": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to delete exercise": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to delete images": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to delete level": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to delete track": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to delete user": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to disconnect": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to download VPN config": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Failed to download VPN configuration. Please try again": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Failed to download backup": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to download exercise test report": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to download stress test report": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to fetch VPN status": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\composables\\useVpnStatus.js"
+  ]
+ },
+ "Failed to fetch achievements": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Failed to fetch available exercises": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to fetch available labs": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Failed to fetch course": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Failed to fetch course exercises": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to fetch course students": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to fetch exercise assignments": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to fetch exercises": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to fetch feed": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "Failed to fetch filter options": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "Failed to fetch lab details": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Failed to fetch pulse": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "Failed to fetch scoreboard": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Failed to fetch stats": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "Failed to fetch student dashboard": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\StudentDashboard.vue"
+  ]
+ },
+ "Failed to fetch students": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Failed to fetch track": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Failed to fetch tracks": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Curriculum.vue"
+  ]
+ },
+ "Failed to fetch user info": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Failed to generate report": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to generate report. Please try again": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "Failed to get hint": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Failed to get logs": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to impersonate. Make sure you have a standalone RangeBox running": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to launch RangeBox": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Failed to launch lab. Check that the student has no active session": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to load activity log": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to load backups": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to load course exercises": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to load curriculum": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to load data": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to load disk usage": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to load exercises for assignment": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to load lab details": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Failed to load profile information": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Failed to load session history": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to load settings": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to load status": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to load students": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to load tracks": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to load user details": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to load workbook chapters": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to obtain WebSocket ticket — connection will not be established": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\RangeBox.vue"
+  ]
+ },
+ "Failed to parse YAML": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to prune build cache": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to prune images": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to re-categorize": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to re-sync VPN": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to refresh session health": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to refresh track": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Failed to regenerate invite": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Failed to register peer": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to remove": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to remove exercises": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to remove lab": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Failed to reorder assignments": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to repair peer": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to reset lab": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Failed to reset stale session": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to resolve lab track for deep-link": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Curriculum.vue"
+  ]
+ },
+ "Failed to retrieve hint": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Failed to save order": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Failed to save track order": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Curriculum.vue"
+  ]
+ },
+ "Failed to start student preview": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to stop RangeBox": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Failed to stop lab": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Failed to sync peers": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to terminate session": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to terminate sessions": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to toggle exercise": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to toggle exercises": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to toggle user status": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to unlock user": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to update": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Failed to update exercise": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to update exercise visibility": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to update instructor": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to update level": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to update track": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Failed to update user. Please try again": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Filter by assignment": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Final confirmation: All current data will be overwritten. Continue?": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "First launch builds the lab image and can take several minutes. Keep this page open; it will refresh on its own when the lab is ready": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "First student to complete (First Blood)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "First to complete an exercise in this course": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "First-Run Setup": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Flag Correct": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Flag Incorrect": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Flag detected": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Flags Submitted": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "Flags Today": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "Flags follow the exact format": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Force Stop": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Force password change on next login": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Fork a template": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "From a template": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "From the server install output": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Generate with AI": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Generates a PDF with one page per student, including scores, attempt counts, hints used, time spent, and achievements": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Get from RangeBox": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\RangeBox.vue"
+  ]
+ },
+ "Go to Exercises": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Hands-on Cybersecurity Training": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Login.vue"
+  ]
+ },
+ "Has flag hash": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Has test steps": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Here is a quick tour to get you from zero to your first running lab. It takes under a minute": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\App.vue"
+  ]
+ },
+ "Hint Used": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Host CPU": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "How long a locked-out account remains inaccessible after exceeding the failed login limit": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "How long a user stays logged in before they must re-authenticate": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "ICS ATT&CK Coverage": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\IcsCoveragePanel.vue"
+  ]
+ },
+ "IOC List": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\TicketPanel.vue"
+  ]
+ },
+ "If your machine is locked down (managed laptop, no App Store access), launch a": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "If your machine is locked down (no admin rights, managed laptop), launch a": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Immediate triage with alert count and severity breakdown": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GradingReport.vue"
+  ]
+ },
+ "Immersive narrative shown to students": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Import from YAML": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Import rejected or tunnel fails to start": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Incident Description": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\TicketPanel.vue"
+  ]
+ },
+ "Incident Review": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GradingReport.vue"
+  ]
+ },
+ "Indicates whether the first-run setup wizard has been completed": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Initializing training environment": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Install WireGuard for Windows": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Install the WireGuard app from the": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Instructor Panel": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Instructor updated": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Investigation Milestones": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GradingReport.vue"
+  ]
+ },
+ "Invite code must be between 4 and 64 characters": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Join the cybersecurity training platform": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "LLM provider connections": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Lab Completed": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Lab Started": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Lab Stopped": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Lab YAML": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Lab networks configured": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Labs Server": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Labs tagged": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\IcsCoveragePanel.vue"
+  ]
+ },
+ "Last Handshake": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Launch As Student": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Launch Lab As Student": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Level 10": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Level 2": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Level 3 pre-spawns Docker containers for all users before the timed test. Only run on an idle system. The pre-spawn and cleanup phases are not timed": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Level 4 spawns standalone RangeBoxes and opens VNC WebSocket connections to each one. Measures VNC frame latency, throughput, and host resource usage. Only run on an idle system": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Level created": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Level deleted": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Level updated": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "List indicators of compromise: IPs, domains, file hashes, URLs": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\TicketPanel.vue"
+  ]
+ },
+ "Live Operations Feed": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "Loading achievements": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Loading activity": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Loading attempts": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Loading chapters": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Loading course": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Loading coverage": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\IcsCoveragePanel.vue"
+  ]
+ },
+ "Loading curriculum": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Loading disk usage": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Loading exercise details": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Loading exercises": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Loading logs": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Loading profile information": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Loading scoreboard": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Loading sessions": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Loading snapshots": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Loading user details": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Loading workbooks": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\WorkbooksLanding.vue"
+  ]
+ },
+ "Lockout Duration": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Login failed. Please check your credentials and try again": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Login.vue"
+  ]
+ },
+ "Look for": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Mac App Store": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Make default": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Make sure you have a lab running from the Exercises page, then scan with": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Make sure you have a lab running from the Exercises page, then try again": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Manage Docker images and build cache": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Manage users, exercises, sessions, VPN peers, curriculum, and settings": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Manage your courses and browse available exercises": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Manual Entry": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Master cybersecurity through structured, hands-on exercises": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Curriculum.vue"
+  ]
+ },
+ "Max Exercise Duration": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Max Failed Logins": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Max possible per exercise: 250 points": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Me (current admin)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Memory Limit per Container": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Min 8 characters": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Missing session or standalone parameter": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\RangeBoxView.vue"
+  ]
+ },
+ "Module status refreshed": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Most labs run on an isolated network you reach over a VPN. Open VPN Setup to download your config and connect. You only do this once": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\App.vue"
+  ]
+ },
+ "Move it to WireGuard's config directory": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Must be at least 8 characters and contain uppercase, lowercase, and a number": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Must start with a letter and contain only letters, numbers, underscores, and hyphens (3-50 characters)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "My Profile": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "My Progress": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\StudentDashboard.vue"
+  ]
+ },
+ "Name reset to default": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Nav updated": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Needs KVM host": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Network security, pen testing, web exploitation, and more": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "New password": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "New users must be approved by an admin before accessing the platform": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Next Objective": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\StudentDashboard.vue"
+  ]
+ },
+ "No Config": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "No achievements earned yet in this course": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "No activity": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "No activity data yet": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "No activity events found": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "No activity events yet": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "No allowed_ips": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "No assignments for this course yet": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "No assignments yet. Create one to group exercises with due dates": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "No attempts recorded": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "No completions yet. Be the first!": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "No connections yet. Add one below": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "No containers found": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "No courses assigned yet. Contact your administrator to create a course": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "No courses yet. Click \"+ Create Course\" above to get started": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "No exercises assigned": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "No exercises assigned to this course yet": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "No exercises assigned yet": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "No exercises available. Contact an administrator to add exercises to the platform": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "No exercises completed yet": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "No exercises in this assignment yet": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "No gaps. Every technique in scope is covered": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\IcsCoveragePanel.vue"
+  ]
+ },
+ "No hints available for this exercise": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "No hints used": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "No labs match your filters": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "No learning paths available yet. Check back soon": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Curriculum.vue"
+  ]
+ },
+ "No levels in this track": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "No local setup? When you start a lab you can launch it with RangeBox instead, a full Kali attack box right in your browser, with nothing to install": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\App.vue"
+  ]
+ },
+ "No pending users": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\AdminPendingTab.vue"
+  ]
+ },
+ "No route to 10.100.x.x": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "No sessions in selected time range": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "No settings in this category": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "No snapshots available. Click \"Create Snapshot\" to create your first backup": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "No students enrolled yet": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "No tagged OT tracks yet": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\IcsCoveragePanel.vue"
+  ]
+ },
+ "No techniques covered yet": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\IcsCoveragePanel.vue"
+  ]
+ },
+ "No test output yet. Click \"Test\" on one of your exercises to begin": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "No tracks yet. Click \"+ Create Track\" to get started": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "No updates yet. Start your investigation and document your findings here": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\TicketPanel.vue"
+  ]
+ },
+ "No users match \"": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "No workbook chapters found. Upload a ZIP to get started": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "No workbooks are available yet": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\WorkbooksLanding.vue"
+  ]
+ },
+ "Not Downloaded": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\composables\\useVpnStatus.js"
+  ]
+ },
+ "Not Running": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Not enrolled in any courses yet": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Number of consecutive wrong-password attempts before the account is temporarily locked": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Open Course": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Open Course &rarr": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Open WireGuard and choose": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Open Workbook": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Open a terminal and run the following command": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Open a track, pick an exercise, and click Launch or Start Exercise. Choose the VPN or a RangeBox when it starts, and your step-by-step workbook opens right alongside": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\App.vue"
+  ]
+ },
+ "Open the WireGuard app and click": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Open walkthrough in new tab": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Open workbook": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\WorkbooksLanding.vue"
+  ]
+ },
+ "Opens today": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Operating system": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Optional Modules": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Overall Progress": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Curriculum.vue"
+  ]
+ },
+ "PDF Report": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "PORT STATE SERVICE": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Login.vue"
+  ]
+ },
+ "Parsed from YAML": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Password change required": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Password changed successfully!": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Password changed successfully! Redirecting": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\ChangePassword.vue"
+  ]
+ },
+ "Paste text here, then press Send to transfer to RangeBox": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\RangeBox.vue"
+  ]
+ },
+ "Paste your Suricata/Snort rules or YARA signatures here": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\TicketPanel.vue"
+  ]
+ },
+ "Peer registered successfully": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Peer repaired": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Pending Approval": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Pending Approvals": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\AdminPendingTab.vue"
+  ]
+ },
+ "Pending Public": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Pick a level, or switch back to \"Course Assessments\"": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Pick from labs already in the platform, in the list below": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Platform Settings": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Please enter a password first": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Please enter a valid email address (name@domain.tld)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Please fill in name, code, start date, and end date": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Please fix the highlighted fields before creating your account": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Please select a ZIP file and a track": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Practice targets deployed": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Privacy Mode": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\AppSidebar.vue"
+  ]
+ },
+ "Prune Build Cache": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Prune Unused Images": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "RTNETLINK answers: Operation not permitted": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "RangeBox connection failed": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\RangeBox.vue"
+  ]
+ },
+ "Re-download the config; each download issues a fresh, valid file": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Re-sync VPN": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Read-only mode. Actions like launching labs are disabled": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\ImpersonationBanner.vue"
+  ]
+ },
+ "Ready. 4 learning paths available": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Real labs. Real tools. Real skills": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Login.vue"
+  ]
+ },
+ "Real-time platform overview": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "Recent History": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Recent WireGuard handshake seen; the tunnel is up": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Refreshing module status": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Register here": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Login.vue"
+  ]
+ },
+ "Registered on VPN Server": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Registration Date": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "Registration failed. Please check your information and try again": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Registration here needs an invite code. Enter the code you were given and submit again": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Registration on this site is limited to people who were given a code. Your instructor issues it": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Remove All": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Remove Docker build cache?\\n\\nFuture image builds will take longer as cached layers must be rebuilt from scratch": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Remove all exercises in this group": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Remove all images not used by running containers. Exercises rebuild on next launch": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Remove all stress test users and data from the database?": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Remove all unused Docker images?\\n\\nExercises will rebuild their images on next student launch (1-3 minute delay)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Remove cached build layers. Future builds will take longer as layers rebuild from scratch": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Remove conflicting peers and re-register from DB": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Remove test users from database": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Repair this peer? Any conflicting peer registrations will be removed and the DB peer will be re-added": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Repeat password": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Replay the orientation tour": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\AppSidebar.vue"
+  ]
+ },
+ "Report format": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "Request failed": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\IcsCoveragePanel.vue"
+  ]
+ },
+ "Require Admin Approval": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Reset Stale": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Reset this exercise for the user": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Response recommendation including host isolation and credential rotation": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GradingReport.vue"
+  ]
+ },
+ "Restart VPN": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Restore failed": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Restoring database from snapshot": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Review & Complete": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Reviewed by": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GradingReport.vue"
+  ]
+ },
+ "Run Test": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Run Tests": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Run with": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "SOC Manager": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GradingReport.vue"
+  ]
+ },
+ "Saving setting": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Scan Warnings (": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Scan the network to discover target machines": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Scenario included": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Scoring Breakdown": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Scoring Guide": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "Search by username or email": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Search by username, email, or student ID": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Search labs": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Security Settings": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Select a lab": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Select a student": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Select all exercises in this group": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Select labs and click": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Select track": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Send to RangeBox": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\RangeBox.vue"
+  ]
+ },
+ "Send to VM": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\RangeBox.vue"
+  ]
+ },
+ "Session Expired": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Session Lifetime": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Session already stopped": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Session terminated": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Setting saved": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Settings saved": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Setup Complete": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Setup token": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "Sign In": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Login.vue"
+  ]
+ },
+ "Sign in here": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Sign in to continue your training": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Login.vue"
+  ]
+ },
+ "Signing In": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Login.vue"
+  ]
+ },
+ "Snapshot created": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Snapshot deleted": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Snapshots capture all users, courses, enrollments, exercise assignments, scores, achievements, and activity logs. Use restore to roll back to a previous point in time": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Source IP identification using Suricata alert grouping": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GradingReport.vue"
+  ]
+ },
+ "Spring 2026": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Stale session — DB shows running but no containers exist": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Start Your Journey": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Start a lab environment under a student's account. The session will be marked as admin-initiated and your RangeBox will be bridged to their network": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Starting Nmap scan": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Login.vue"
+  ]
+ },
+ "Starting lab environment": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Status Update": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\TicketPanel.vue"
+  ]
+ },
+ "Step-by-step guides for every track on this range. Open one to read the full walkthrough, or reach an individual exercise's workbook from its page": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\WorkbooksLanding.vue"
+  ]
+ },
+ "Step-by-step walkthrough for this exercise": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Stop Exercise": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Stress test poll error": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Student ID": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Student Preview": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Students are enrolled by an administrator. You can view progress, download reports, and remove students": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Submission failed": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Submit Flag": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Successfully enrolled!": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "System changes (covered by later backup)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "System changes (not yet backed up)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Tactic heatmap": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\IcsCoveragePanel.vue"
+  ]
+ },
+ "Tactics touched": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\IcsCoveragePanel.vue"
+  ]
+ },
+ "Take the tour": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\AppSidebar.vue"
+  ]
+ },
+ "Target Hostnames": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Techniques covered": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\IcsCoveragePanel.vue"
+  ]
+ },
+ "Terminate All": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "That email uses a reserved domain (.local, .example, .invalid, .test). Use a real, deliverable address": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "That is the whole loop: connect, launch, follow the workbook. You can replay this tour anytime from the sidebar menu. Have fun": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\App.vue"
+  ]
+ },
+ "The Pulse": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "The WSS URL for the WebSocket tunnel (e.g. wss://vpn.yourdomain.com)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "The WireGuard server public key included in student config files": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "The default time limit for an exercise session before it is automatically stopped": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "The expert investigation for this scenario would include": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GradingReport.vue"
+  ]
+ },
+ "The first connection may take a few extra seconds while networking components are installed automatically": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "The lab environment failed to start": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "The lab environment hit an error": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "The lab environment was shut down when the timer reached zero. Completed flags are saved, but anything left inside the lab machines is gone. Relaunch to keep working": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "The lab is taking longer than expected to start; give it a moment and refresh": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "The maximum time a student can extend a single exercise session": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "The public host:port of the WireGuard server that students connect to": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "The status check did not respond. The backend may be down or unreachable": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "This assignment is locked by your instructor": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Course.vue"
+  ]
+ },
+ "This edition ships no optional modules, so there is nothing to configure here": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "This exercise's walkthrough lives in a course workbook. Open the exercise from the course to read it": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "This install requires the one-time setup token the installer generated (in the server's .env / install output)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "This is the only prerequisite. All other VPN components are installed automatically when you connect": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "This page is opened from an active exercise or the dashboard": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\RangeBoxView.vue"
+  ]
+ },
+ "This stops the VPN and cleans up all tunnel connections automatically": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Ticket Updates": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\TicketPanel.vue"
+  ]
+ },
+ "Timed out waiting for the lab to start": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Total Exercises": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Curriculum.vue"
+  ]
+ },
+ "Total Flag Attempts": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Total Hints Used": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Track / Level": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Track created": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Track deleted": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Track updated": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Tracks & Levels": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Tunnel active but no lab traffic": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Unable to access interface": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Unavailable on this server": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Unbacked changes": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Unregistered Users": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Untagged labs": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\IcsCoveragePanel.vue"
+  ]
+ },
+ "Upload Chapter Files": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Upload Exercise": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "Upload a ZIP containing numbered markdown files (e.g. 00_Introduction.md, 01_Network_Discovery.md). The wiki will auto-rebuild after upload": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Upload failed": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "User Approved": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "User Details": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "User Manual": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\AppSidebar.vue"
+  ]
+ },
+ "User Registered": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "User approved": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "User created successfully": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "User deleted": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "User unlocked": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Username cannot contain spaces": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "VIEWING AS": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\ImpersonationBanner.vue"
+  ]
+ },
+ "VPN Configuration": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "VPN Downloaded": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "VPN Enabled": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "VPN Endpoint": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "VPN Peer Management": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "VPN Server Public Key": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "VPN Setup": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\AppSidebar.vue"
+  ]
+ },
+ "VPN Setup Instructions": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "VPN Status": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\StudentDashboard.vue"
+  ]
+ },
+ "VPN access is turned off for this platform. Launch a RangeBox to reach your labs from the browser instead": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "VPN profile generated": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "Verify Connection": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Verifying module status": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "View As": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\composables\\useImpersonation.js"
+  ]
+ },
+ "View Details": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "View Exercises": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "View Expert Investigation (for learning, not scoring)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GradingReport.vue"
+  ]
+ },
+ "View pending approvals": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "View student's RangeBox screen in new tab": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "WebSocket Tunnel": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "WebSocket Tunnel URL": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Welcome back": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Login.vue"
+  ]
+ },
+ "Welcome to the range": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\App.vue"
+  ]
+ },
+ "When enabled, new user registrations must be approved by an admin before the account can log in": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "When you're done with labs": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Wiki build": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "WireGuard not installed — run Step 1": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Workbook Management": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Wraps WireGuard traffic in a WebSocket tunnel, useful for Cloudflare Tunnel deployments": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Write a brief executive summary of the incident and response": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\TicketPanel.vue"
+  ]
+ },
+ "Yes/No": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\composables\\useVpnStatus.js"
+  ]
+ },
+ "You already have an active lab session": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "You are not enrolled in any courses. Enter an invite code above to join": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\CourseList.vue"
+  ]
+ },
+ "You are set": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\App.vue"
+  ]
+ },
+ "You cannot disable your own account": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "You've been hired by ACME Corp to assess": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "Your Rank": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\StudentDashboard.vue"
+  ]
+ },
+ "Your VPN IP": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Your enrolled courses and classrooms": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\CourseList.vue"
+  ]
+ },
+ "Your lab environment is shutting down and this panel will close in a moment": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Your labs live under Exercises, grouped into tracks by skill. Courses holds any work an instructor has assigned you": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\App.vue"
+  ]
+ },
+ "Your password must be changed before you can continue": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\ChangePassword.vue"
+  ]
+ },
+ "Your peer is registered on the server but no recent handshake was seen; activate the tunnel on your machine": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "Your session expired": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Your targets": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "Your training dashboard": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\StudentDashboard.vue"
+  ]
+ },
+ "ZIP Structure Guide": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "[#] ip link add ocr-vpn type wireguard [#] /bin/bash -c '...' [#] wg setconf ocr-vpn /dev/fd/63 [#] ip -4 address add 10.0.0.X/24 dev ocr-vpn [#] ip link set mtu ... up dev ocr-vpn [#] ip -4 route add 10.100.0.0/16 dev ocr-vpn": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "and are case sensitive. Submit the whole value, including": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "and run it. Installation requires administrator rights": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "answer provided (-3 pts)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GradingReport.vue"
+  ]
+ },
+ "attemptsKey(s.id, lab.lab_id) in studentAttempts ? 'Hide attempts' : 'Show every attempt'": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "bonus points": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GradingReport.vue"
+  ]
+ },
+ "button above": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "calls in": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "collapsed ? 'Expand' : 'Collapse'": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\AppSidebar.vue"
+  ]
+ },
+ "color: track.color ||": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "currentSpec.base_url_hint || 'https://...'": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "currentSpec.key_hint || ''": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "currentSpec.model_hint || currentSpec.default_model || ''": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "desktop environment": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\RangeBox.vue"
+  ]
+ },
+ "docker-compose.yml content": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "e.g. CH_COURSE01_Weekly_Challenges": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "e.g. CYB301": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "e.g. Course Weekly Challenges": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "e.g. Getting Started": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "e.g. My Provider, Lab Ollama": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "e.g. Network Security": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "e.g. Network Security Exercise": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "e.g. Spring 2026": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "e.g. network-security": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "e.g. shield": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "entries &middot": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "enumeration, web, network": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "err: false, testMsg": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "guidance received (-1 pt)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GradingReport.vue"
+  ]
+ },
+ "icon: track.icon ||": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "images &middot": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "in the last year": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "isAssignmentLocked(asn) ? 'Make Available Now' : 'Lock Assignment'": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "isCollapsed ? 'Expand' : 'Minimize'": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\RangeBox.vue"
+  ]
+ },
+ "isDark ? 'Switch to light mode' : 'Switch to dark mode'": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\App.vue"
+  ]
+ },
+ "isFullscreen ? 'Exit Fullscreen' : 'Fullscreen'": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\RangeBox.vue"
+  ]
+ },
+ "just now": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "lab.display_name ? 'Custom name (click pencil to edit)' : ''": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorPanel.vue"
+  ]
+ },
+ "lab.is_active ? 'Disable' : 'Enable'": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "lab.note || ''": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\IcsCoveragePanel.vue"
+  ]
+ },
+ "labs completed": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\StudentDashboard.vue"
+  ]
+ },
+ "last backup was N days ago": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "llm.form.label =": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Profile.vue"
+  ]
+ },
+ "macOS may ask you to allow the VPN configuration the first time": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "met at": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GradingReport.vue"
+  ]
+ },
+ "milestones +": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GradingReport.vue"
+  ]
+ },
+ "nmap -sV 10.10.14.0/24": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Login.vue"
+  ]
+ },
+ "no data yet": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "nudge received": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GradingReport.vue"
+  ]
+ },
+ "ocr init --user new": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "ocr ~ setup": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Register.vue"
+  ]
+ },
+ "ocr-vpn already exists": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "on the same screen": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "or toggle the tunnel off from the menu bar icon": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "payload), axios.put(": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "points (": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GradingReport.vue"
+  ]
+ },
+ "privacyMode ? 'Show names (Privacy OFF)' : 'Mask names (Privacy ON)'": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\AppSidebar.vue"
+  ]
+ },
+ "return imageDisplayName.value ?": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\RangeBox.vue"
+  ]
+ },
+ "rgba(34, 197, 94, 0.1)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "rgba(59, 130, 246, 0.1)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "root@ocr ~": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Login.vue"
+  ]
+ },
+ "same as yesterday": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\InstructorDashboard.vue"
+  ]
+ },
+ "scenario: |": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "services: target: build": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "services: target: build: context: ./containers/target dockerfile: Dockerfile hostname: target-host labels: ip_offset: \"10\" restart: unless-stopped": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "setup incomplete": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Setup.vue"
+  ]
+ },
+ "ssh admin@10.10.14.12": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Login.vue"
+  ]
+ },
+ "still preparing": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "sudo apt update && sudo apt install wireguard -y": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "sudo wg show": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "sudo wg-quick down ocr-vpn": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "sudo wg-quick down ocr-vpn && sudo wg-quick up ocr-vpn": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "sudo wg-quick up ocr-vpn": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "tech.note || ''": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "test steps": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "testerResults[lab.slug].status.toUpperCase() + ' - ' + (testerResults[lab.slug].date || '')": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "testerSummaryFailed + ' failed'": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "testerSummaryPassed + ' passed'": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "testerSummaryWarned + ' warnings'": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "ticket updates submitted": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GradingReport.vue"
+  ]
+ },
+ "to manage students, exercises, assignments, and reports": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "to stress test the platform": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "to validate exercises end-to-end": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "track-grid .track-card": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\App.vue"
+  ]
+ },
+ "translate(-50%, -50%)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\components\\GuidedTour.vue"
+  ]
+ },
+ "user.is_active ? 'Disable' : 'Enable'": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "volumes &middot": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Admin.vue"
+  ]
+ },
+ "vpnStatus.enabled ? '' : 'An administrator has turned VPN access off for this platform'": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "wiki/range/ /CH.../page/": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ },
+ "with a recent time and data received. If both appear, you're connected! Start a lab from the Exercises page and scan its network": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\Dashboard.vue"
+  ]
+ },
+ "workbookUrl: cannot resolve workbook field (no namespace, no course context)": {
+  "count": 1,
+  "files": [
+   "platform\\frontend\\src\\views\\TrackDetail.vue"
+  ]
+ }
+}

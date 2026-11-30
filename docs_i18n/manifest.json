@@ -1,0 +1,275 @@
+{
+ "batches": [
+  {
+   "batch": "batch_00.json",
+   "files": 11,
+   "segments": 255,
+   "words": 4734
+  },
+  {
+   "batch": "batch_01.json",
+   "files": 12,
+   "segments": 249,
+   "words": 4180
+  },
+  {
+   "batch": "batch_02.json",
+   "files": 12,
+   "segments": 241,
+   "words": 3627
+  },
+  {
+   "batch": "batch_03.json",
+   "files": 12,
+   "segments": 252,
+   "words": 4018
+  },
+  {
+   "batch": "batch_04.json",
+   "files": 14,
+   "segments": 245,
+   "words": 4065
+  },
+  {
+   "batch": "batch_05.json",
+   "files": 12,
+   "segments": 246,
+   "words": 3878
+  },
+  {
+   "batch": "batch_06.json",
+   "files": 14,
+   "segments": 258,
+   "words": 3808
+  },
+  {
+   "batch": "batch_07.json",
+   "files": 6,
+   "segments": 228,
+   "words": 3584
+  },
+  {
+   "batch": "batch_08.json",
+   "files": 3,
+   "segments": 239,
+   "words": 4715
+  },
+  {
+   "batch": "batch_09.json",
+   "files": 4,
+   "segments": 228,
+   "words": 3950
+  },
+  {
+   "batch": "batch_10.json",
+   "files": 3,
+   "segments": 238,
+   "words": 4046
+  },
+  {
+   "batch": "batch_11.json",
+   "files": 3,
+   "segments": 226,
+   "words": 3624
+  },
+  {
+   "batch": "batch_12.json",
+   "files": 4,
+   "segments": 251,
+   "words": 4023
+  },
+  {
+   "batch": "batch_13.json",
+   "files": 2,
+   "segments": 190,
+   "words": 2871
+  },
+  {
+   "batch": "batch_14.json",
+   "files": 3,
+   "segments": 179,
+   "words": 2822
+  },
+  {
+   "batch": "batch_15.json",
+   "files": 2,
+   "segments": 186,
+   "words": 2969
+  },
+  {
+   "batch": "batch_16.json",
+   "files": 2,
+   "segments": 181,
+   "words": 3192
+  },
+  {
+   "batch": "batch_17.json",
+   "files": 3,
+   "segments": 236,
+   "words": 4393
+  },
+  {
+   "batch": "batch_18.json",
+   "files": 4,
+   "segments": 204,
+   "words": 3320
+  },
+  {
+   "batch": "batch_19.json",
+   "files": 3,
+   "segments": 213,
+   "words": 3261
+  },
+  {
+   "batch": "batch_20.json",
+   "files": 4,
+   "segments": 227,
+   "words": 3907
+  },
+  {
+   "batch": "batch_21.json",
+   "files": 3,
+   "segments": 236,
+   "words": 3725
+  },
+  {
+   "batch": "batch_22.json",
+   "files": 4,
+   "segments": 241,
+   "words": 4083
+  },
+  {
+   "batch": "batch_23.json",
+   "files": 3,
+   "segments": 209,
+   "words": 3538
+  },
+  {
+   "batch": "batch_24.json",
+   "files": 3,
+   "segments": 243,
+   "words": 4037
+  },
+  {
+   "batch": "batch_25.json",
+   "files": 4,
+   "segments": 247,
+   "words": 4473
+  },
+  {
+   "batch": "batch_26.json",
+   "files": 2,
+   "segments": 186,
+   "words": 3619
+  },
+  {
+   "batch": "batch_27.json",
+   "files": 4,
+   "segments": 243,
+   "words": 4480
+  },
+  {
+   "batch": "batch_28.json",
+   "files": 3,
+   "segments": 226,
+   "words": 3695
+  },
+  {
+   "batch": "batch_29.json",
+   "files": 4,
+   "segments": 260,
+   "words": 3698
+  },
+  {
+   "batch": "batch_30.json",
+   "files": 3,
+   "segments": 247,
+   "words": 3018
+  },
+  {
+   "batch": "batch_31.json",
+   "files": 3,
+   "segments": 173,
+   "words": 2674
+  },
+  {
+   "batch": "batch_32.json",
+   "files": 4,
+   "segments": 244,
+   "words": 3183
+  },
+  {
+   "batch": "batch_33.json",
+   "files": 2,
+   "segments": 179,
+   "words": 2548
+  },
+  {
+   "batch": "batch_34.json",
+   "files": 3,
+   "segments": 190,
+   "words": 2932
+  },
+  {
+   "batch": "batch_35.json",
+   "files": 3,
+   "segments": 235,
+   "words": 4144
+  },
+  {
+   "batch": "batch_36.json",
+   "files": 4,
+   "segments": 257,
+   "words": 3541
+  },
+  {
+   "batch": "batch_37.json",
+   "files": 2,
+   "segments": 245,
+   "words": 2484
+  },
+  {
+   "batch": "batch_38.json",
+   "files": 2,
+   "segments": 234,
+   "words": 4966
+  },
+  {
+   "batch": "batch_39.json",
+   "files": 2,
+   "segments": 218,
+   "words": 3945
+  },
+  {
+   "batch": "batch_40.json",
+   "files": 2,
+   "segments": 199,
+   "words": 3587
+  },
+  {
+   "batch": "batch_41.json",
+   "files": 3,
+   "segments": 247,
+   "words": 3639
+  },
+  {
+   "batch": "batch_42.json",
+   "files": 2,
+   "segments": 186,
+   "words": 2557
+  },
+  {
+   "batch": "batch_43.json",
+   "files": 3,
+   "segments": 181,
+   "words": 2565
+  },
+  {
+   "batch": "batch_44.json",
+   "files": 4,
+   "segments": 217,
+   "words": 3159
+  }
+ ],
+ "total_segments": 10115
+}
